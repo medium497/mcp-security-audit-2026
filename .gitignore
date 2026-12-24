@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Credentials & MCP Publisher Dotfiles (Never commit or package!)
+.env
+.env.*
+.mcpregistry_*
+.npmrc
+.pypirc
+
+# OS
+.DS_Store
+Thumbs.db
