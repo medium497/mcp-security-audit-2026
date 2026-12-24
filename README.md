@@ -1,5 +1,7 @@
 # Security & OSINT MCP Server Audit (2026)
 
+> **Full Investigation Writeup on Medium:** [I Audited 100 Security MCP Servers: 0 Backdoors, 4 Supply-Chain Failures](https://medium.com/@felt_boots/i-audited-100-security-mcp-servers-0-backdoors-4-supply-chain-failures-b3efd1bd7a8c)
+
 Companion artifacts, passive pre-install scanner, YARA/Sigma detection rules, and reproducible cohort manifests for the passive static & OSINT audit of **100 public Security/OSINT MCP servers and Agent Skills (`SKILL.md`)** benchmarked against **10 official vendor MCP repositories** (`N = 110`, captured December 24, 2026 UTC).
 
 ## Headline Results (`N = 100` Community vs. `N = 10` Official Baseline)
